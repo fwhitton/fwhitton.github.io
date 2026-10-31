@@ -24,7 +24,7 @@ $$
 We can generalise the exponent in the sum and define the so-called Riemann zeta function:
 
 $$
-\zeta(s) = \sum_{n=1}^\infty \frac{1}{n^s} = \frac{1}{1^s} + \frac1{2^s} + \frac{1}{3^s}
+\zeta(s) = \sum_{n=1}^\infty \frac{1}{n^s} = \frac{1}{1^s} + \frac1{2^s} + \frac{1}{3^s} + \cdots
 $$
 
 There is an intimate link between this sum and the prime numbers. Consider the following method, analogous to the sieve of Eratosthenes. Multiply the sum by $1/2^s$ so that every denominator picks up a factor of $2$:
@@ -42,7 +42,7 @@ $$
 Now we do the same multiplying by $1/3^s$:
 
 $$
-\frac{1}{3^s}\Big(1-\frac{1}{2^s}\Big)\zeta(s) = \frac{1}{3^2}+\frac{1}{9^s}+\frac{1}{15^s}+\cdots
+\frac{1}{3^s}\Big(1-\frac{1}{2^s}\Big)\zeta(s) = \frac{1}{3^s}+\frac{1}{9^s}+\frac{1}{15^s}+\cdots
 $$
 
 And subtracting this removes all denominators with a factor of 3:
