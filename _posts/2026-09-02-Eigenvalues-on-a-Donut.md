@@ -65,7 +65,7 @@ $$
 where
 
 $$
-\hat{f}(m,n) = \int_{\mathbb{T}} f(x,y) \exp(2\pi i (mx+ny))\,dxdy.
+\hat{f}(m,n) = \int_{\mathbb{T}} f(x,y) \exp(-2\pi i (mx+ny))\,dxdy.
 $$
 
 The advantage of the notation $\hat{f}$ over the usual $a_n$ or $c_n$ for a coefficient is to remind us that the coefficient depends directly on the function $f$. While $f$ is a function on $\mathbb{T}$, we'll see later that $\hat{f}$ is a function on $\hat{\mathbb{T}}$.
