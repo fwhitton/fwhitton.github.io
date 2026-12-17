@@ -17,6 +17,7 @@ Taken assessed graduate courses in:
 - Analytic and Asymptotic Methods
 - Thermodynamic Properties of Black Holes
 - Differential Topology
+- Dynamics of Smooth Convex Billiards
 
 **Durham University: MMath (Hons) in Mathematics**  (2021 - 2025)
 
@@ -51,8 +52,8 @@ I was a teaching assistant on the following courses:
 ---
 
 ## Written Work
-- Corner Regularity of Laplacian Eigenfunctions (pre-print) <a href="https://arxiv.org/abs/2610.09095">arxiv.org/abs/2610.09095</a>
-- Eigenvalues of the Robin Laplacian (Level 4 Project Report) <a href="/assets/Project_Report.pdf">here</a>.
+- Corner Regularity of Laplacian Eigenfunctions (To appear in Proceedings of the Royal Society of Edinburgh) <a href="https://arxiv.org/abs/2610.09095">arxiv.org/abs/2610.09095</a>
+- Eigenvalues of the Robin Laplacian <a href="/assets/Project_Report.pdf">Level 4 Project Report</a>.
 
 ---
 
